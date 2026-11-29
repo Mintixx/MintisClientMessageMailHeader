@@ -1,2 +1,12 @@
-
-hifgfgfgfgfgfgfg
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "announcement-001",
+      "from": "Mintis Team",
+      "subject": "Welcome!",
+      "body": "Your message goes here.",
+      "sentAt": "2026-11-29T15:00:00Z"
+    }
+  ]
+}
