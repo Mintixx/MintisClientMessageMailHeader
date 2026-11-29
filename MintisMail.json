@@ -3,16 +3,15 @@
     "id": "welcome-2026-01",
     "title": "Welcome to Mintis",
     "message": "Thanks for using Mintis!",
-      "head": "Mintixx_",
+    "head": "Notch",
     "image": "Screenshot 2026-11-29 042718.png",
-    "pinned": "True"
+    "pinned": true
   },
   {
-    "id": "welcome-2026-02",
-    "title": "Welcome to Mintis",
-    "message": "Thanks for using Mintis!",
-        "head": "Dream",
-    "image": "Screenshot 2026-11-29 042718.png",
-    "pinned": "False"
+    "id": "update-2026-02",
+    "title": "New update",
+    "message": "The latest update is available!",
+    "head": "Mintixx_",
+    "pinned": false
   }
 ]
