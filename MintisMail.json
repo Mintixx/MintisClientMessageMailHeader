@@ -10,3 +10,17 @@
     }
   ]
 }
+
+
+{
+  "version": 1,
+  "messages": [
+    {
+      "id": "announcement-002",
+      "from": "Mintis Team",
+      "subject": "Welcome!",
+      "body": "nice to announce that our client is almost done!done!done!done!done!done!done!done!done!done!done!.",
+      "sentAt": "2026-11-29T15:00:00Z"
+    }
+  ]
+}
