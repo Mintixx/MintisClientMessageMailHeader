@@ -1,1 +1,20 @@
-
+[
+  {
+    "id": "welcome-2026-01",
+    "title": "Welcome to Mintis",
+    "tag": "FEATURES",
+    "summary": "A short preview shown on the card.",
+    "message": "Full news text goes here.\n\nNew lines are kept in the reader.",
+    "image": "images/welcome-scene.png",
+    "skinImage": "images/mintixx-skin.png",
+    "background": "#123456"
+  },
+  {
+    "id": "update-2026-02",
+    "title": "Latest update",
+    "tag": "UPDATE",
+    "message": "Full update text.",
+    "image": "images/update.png",
+    "background": "#182338"
+  }
+]
