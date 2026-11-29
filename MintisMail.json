@@ -1,26 +1,9 @@
-{
-  "version": 1,
-  "messages": [
-    {
-      "id": "announcement-001",
-      "from": "Mintis Team",
-      "subject": "Welcome!",
-      "body": "nice to announce that our client is almost done!.",
-      "sentAt": "2026-11-29T15:00:00Z"
-    }
-  ]
-}
-
-
-{
-  "version": 2,
-  "messages": [
-    {
-      "id": "announcement-002",
-      "from": "Mintis Team",
-      "subject": "Welcome!",
-      "body": "nice to announce that our client is almost done!done!done!done!done!done!done!done!done!done!done!.",
-      "sentAt": "2026-11-29T15:00:00Z"
-    }
-  ]
-}
+[
+  {
+    "id": "welcome-2026-01",
+    "title": "Welcome to Mintis",
+    "message": "Thanks for using Mintis!",
+    "head": "Notch",
+    "image": "https://search.brave.com/images?q=Brave+%28browser%29&context=W3sic3JjIjoiaHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi85LzkzL0JyYXZlX0xvZ29fJTI4MjAyNCUyOS5zdmcvMjUwcHgtQnJhdmVfTG9nb18lMjgyMDI0JTI5LnN2Zy5wbmciLCJ0ZXh0IjoiQnJhdmUgTG9nbyAoMjAyNCkiLCJwYWdlX3VybCI6Imh0dHBzOi8vaXQud2lraXBlZGlhLm9yZy93aWtpL0JyYXZlXyhicm93c2VyKSJ9XQ%3D%3D&sig=d3c84ed0840f687dd8f24a5c346851203f2beea94aef20b16ca991087b9fca6a&nonce=e11a50ab9e21ee6906f21af21a99de0d&source=infoboxImg"
+  }
+]
