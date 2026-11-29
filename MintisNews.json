@@ -3,8 +3,10 @@
     "id": "welcome-2026-01",
     "title": "Welcome to Mintis",
     "tag": "FEATURES",
-    "summary": "A short preview shown on the card.",
-    "message": "Full news text goes here.\n\nNew lines are kept in the reader.",
+    "summary": "Everything new in the launcher and client.",
+    "line_1": "Welcome to Mintis!",
+    "line_2": "",
+    "line_3": "Here are the latest features.",
     "image": "Screenshot 2026-11-29 042718.png",
     "skinImage": "skinmc.png",
     "background": "#123456"
@@ -13,7 +15,8 @@
     "id": "update-2026-02",
     "title": "Latest update",
     "tag": "UPDATE",
-    "message": "Full update text.",
+    "line_1": "Full news text goes here.",
+    "line_2": "New lines are shown in the article view.",
     "image": "images/update.png",
     "background": "#182338"
   }
