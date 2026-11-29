@@ -1,23 +1,25 @@
 [
   {
-    "id": "welcome-2026-01",
-    "title": "Welcome to Mintis",
-    "tag": "FEATURES",
-    "summary": "Everything new in the launcher and client.",
-    "line_1": "Welcome to Mintis!",
+    "id": "client-news-2026-11",
+    "title": "Mintis Client v2.4 Update",
+    "tag": "CLIENT NEWS",
+    "summary": "Massive FPS boosts, redesigned HUD modules, and smoother cosmetics.",
+    "line_1": "The latest Mintis Client update is officially live! We have completely overhauled our rendering engine to deliver up to 35% higher FPS in heavy PvP fights.",
     "line_2": "",
-    "line_3": "Here are the latest features. Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.Here are the latest features.",
-    "image": "Screenshot 2026-11-29 042718.png",
+    "line_3": "What's new in this release: Custom Keystrokes & CPS counters, a cleaner Waypoint system, instant profile switching, and full support for animated cloaks and wings. Restart your launcher to auto-update now!",
+    "image": "images/client-update.png",
     "skinImage": "skinmc.png",
     "background": "#123456"
   },
   {
-    "id": "update-2026-02",
-    "title": "Latest update",
-    "tag": "UPDATE",
-    "line_1": "Full news text goes here.",
-    "line_2": "New lines are shown in the article view.",
-    "image": "images/update.png",
-    "background": "#182338"
+    "id": "giveaway-2026-11",
+    "title": "Winter Launch Giveaway!",
+    "tag": "GIVEAWAY",
+    "summary": "Win exclusive Mintis+ ranks, custom cosmetics, and Nitro.",
+    "line_1": "To celebrate the new Mintis Launcher release, we are hosting a massive community giveaway! Five lucky players will take home lifetime Mintis+ ranks and exclusive seasonal cosmetics.",
+    "line_2": "",
+    "line_3": "How to enter: Join our official Discord server, head over to the #giveaways channel, and react to the pinned message before December 5th. Winners will be announced live—good luck!",
+    "image": "images/giveaway.png",
+    "background": "#2b1215"
   }
 ]
