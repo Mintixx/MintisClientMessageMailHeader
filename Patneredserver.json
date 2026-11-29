@@ -10,5 +10,11 @@
     "host": "mc.hypixel.net",
     "tag": "Minigames",
     "color": "#FFAA00"
+  },
+  {
+    "name": "Hypixell",
+    "host": "mc.hypixel.nelt",
+    "tag": "Minigames",
+    "color": "#FFAA00"
   }
 ]
