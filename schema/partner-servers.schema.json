@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Mintixx/MintisClientMessageMailHeader/refs/heads/main/schema/partner-servers.schema.json",
+  "title": "Mintis partner servers (Patneredserver.json)",
+  "description": "Partner servers on the launcher's Servers page, in display order. At most 4. Hosts must be unique (checked by scripts/validate.py).",
+  "type": "array",
+  "maxItems": 4,
+  "items": {
+    "type": "object",
+    "required": ["name", "host", "tag", "color"],
+    "additionalProperties": false,
+    "properties": {
+      "name": { "type": "string", "minLength": 1, "maxLength": 32 },
+      "host": { "type": "string", "maxLength": 255, "pattern": "^[A-Za-z0-9]([A-Za-z0-9.-]*[A-Za-z0-9])?(:[0-9]{1,5})?$", "description": "Host name, optionally with :port. No https://, no spaces." },
+      "tag": { "enum": ["Minigames", "PvP", "MMORPG", "Anarchy", "Survival"] },
+      "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "description": "Tile colour until the server's own icon loads." }
+    }
+  }
+}

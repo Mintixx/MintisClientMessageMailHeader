@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Mintixx/MintisClientMessageMailHeader/refs/heads/main/schema/news.schema.json",
+  "title": "Mintis news feed (MintisNews.json)",
+  "description": "A list of news posts shown in the launcher. The file may also be completely empty while there are no posts.",
+  "type": "array",
+  "maxItems": 100,
+  "items": {
+    "type": "object",
+    "required": ["title", "tag"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "minLength": 1, "maxLength": 100, "description": "Unique per post. If left out, the launcher makes one up from the content." },
+      "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+      "tag": { "type": "string", "minLength": 1, "maxLength": 32, "description": "Small label such as UPDATE or GIVEAWAY." },
+      "summary": { "type": "string", "minLength": 1, "maxLength": 240, "description": "Short preview on the card." },
+      "message": { "type": "string", "minLength": 1, "maxLength": 12000, "description": "Full text. Use this OR line_1, line_2, ... never both." },
+      "image": { "type": "string", "minLength": 1, "maxLength": 2048, "description": "Path inside this repo (images/post.png) or a https://raw.githubusercontent.com/ URL." },
+      "skinImage": { "type": "string", "minLength": 1, "maxLength": 2048, "description": "Same rules as image." },
+      "background": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$", "description": "Card colour, for example #123456." }
+    },
+    "patternProperties": {
+      "^line_([1-9][0-9]?|100)$": { "type": "string", "maxLength": 12000, "description": "One paragraph. Numbered from line_1. Empty lines are allowed." }
+    },
+    "if": { "required": ["message"] },
+    "then": { "patternProperties": { "^line_": false } },
+    "else": { "required": ["line_1"] }
+  }
+}

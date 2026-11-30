@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Mintixx/MintisClientMessageMailHeader/refs/heads/main/schema/mail.schema.json",
+  "title": "Mintis mail feed (MintisMail.json)",
+  "description": "Messages shown in the launcher's mail menu. Either a plain array, or {\"version\": 1, \"messages\": [...]}. The file must not be empty.",
+  "$defs": {
+    "message": {
+      "type": "object",
+      "additionalProperties": false,
+      "allOf": [
+        { "anyOf": [{ "required": ["title"] }, { "required": ["subject"] }] },
+        { "anyOf": [{ "required": ["message"] }, { "required": ["body"] }] }
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160, "description": "Subject line. 'subject' works too." },
+        "subject": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 6000, "description": "Message text. 'body' works too." },
+        "body": { "type": "string", "minLength": 1, "maxLength": 6000 },
+        "from": { "type": "string", "minLength": 1, "maxLength": 80, "description": "Sender name. Defaults to Mintis Team." },
+        "sentAt": { "type": "string", "minLength": 1, "maxLength": 40, "description": "A date such as 2026-11-30 or 2026-11-30T12:00:00Z." },
+        "image": { "type": "string", "minLength": 1, "maxLength": 2048 },
+        "head": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^([Aa][Cc][Tt][Ii][Vv][Ee]|[0-9a-fA-F]{32}|[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}|[A-Za-z0-9_]{3,16})$",
+          "description": "Minecraft username, UUID, or 'active' (the signed-in player)."
+        },
+        "pinned": {
+          "oneOf": [{ "type": "boolean" }, { "type": "string", "pattern": "^(true|false)$" }],
+          "description": "true keeps the message at the top."
+        }
+      }
+    }
+  },
+  "oneOf": [
+    { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/message" } },
+    {
+      "type": "object",
+      "required": ["messages"],
+      "additionalProperties": false,
+      "properties": {
+        "version": { "const": 1 },
+        "messages": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/message" } }
+      }
+    }
+  ]
+}
