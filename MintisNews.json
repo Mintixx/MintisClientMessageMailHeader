@@ -1,49 +1,74 @@
 [
   {
-    "id": "client-news-2026-11",
-    "title": "Mintis Client v2.4 Update",
-    "tag": "CLIENT NEWS",
-    "summary": "Massive FPS boosts, redesigned HUD modules, and smoother cosmetics.",
-    "line_1": "The latest Mintis Client update is officially live! We have completely overhauled our rendering engine to deliver up to 35% higher FPS in heavy PvP fights.",
+    "id": "profile-switching-2026-11",
+    "title": "Switch Profiles in a Flash",
+    "tag": "LAUNCHER TIP",
+    "summary": "Jump between your Minecraft setups without the hassle.",
+    "line_1": "Trying a new modpack? Keep your existing setup untouched and create a separate profile for your next adventure.",
     "line_2": "",
-    "line_3": "What's new in this release: Custom Keystrokes & CPS counters, a cleaner Waypoint system, instant profile switching, and full support for animated cloaks and wings. Restart your launcher to auto-update now!",
+    "line_3": "Use the profile selector on the launch button to choose which instance to play. Each profile keeps its own game version and mods.",
     "image": "jungle-lake.png",
     "skinImage": "skinmc.png",
-    "background": "#123456"
+    "background": "#16263a"
   },
   {
-    "id": "giveaway-2026-11",
-    "title": "Winter Launch Giveaway!",
-    "tag": "GIVEAWAY",
-    "summary": "Win exclusive Mintis+ ranks, custom cosmetics, and Nitro.",
-    "line_1": "To celebrate the new Mintis Launcher release, we are hosting a massive community giveaway! Five lucky players will take home lifetime Mintis+ ranks and exclusive seasonal cosmetics.",
-    "line_2": "",
-    "line_3": "How to enter: Join our official Discord server, head over to the #giveaways channel, and react to the pinned message before December 5th. Winners will be announced live—good luck!",
-    "image": "jungle-lake.png",
-    "skinImage": "skinmc.png",
-    "background": "#2b1215"
-  {
-    "id": "client-news-2026-11",
-    "title": "Mintis Client v2.4 Update",
+    "id": "hud-customization-2026-11",
+    "title": "Make Your HUD Yours",
     "tag": "CLIENT NEWS",
-    "summary": "Massive FPS boosts, redesigned HUD modules, and smoother cosmetics.",
-    "line_1": "The latest Mintis Client update is officially live! We have completely overhauled our rendering engine to deliver up to 35% higher FPS in heavy PvP fights.",
+    "summary": "Custom Keystrokes and CPS counters arrive in Mintis Client v2.4.",
+    "line_1": "Keep the information you need close at hand with the new HUD modules.",
     "line_2": "",
-    "line_3": "What's new in this release: Custom Keystrokes & CPS counters, a cleaner Waypoint system, instant profile switching, and full support for animated cloaks and wings. Restart your launcher to auto-update now!",
+    "line_3": "Set up Keystrokes and CPS counters to suit your play style, then get back into the action.",
     "image": "jungle-lake.png",
     "skinImage": "skinmc.png",
-    "background": "#123456"
+    "background": "#17352d"
   },
   {
-    "id": "giveaway-2026-11",
-    "title": "Winter Launch Giveaway!",
-    "tag": "GIVEAWAY",
-    "summary": "Win exclusive Mintis+ ranks, custom cosmetics, and Nitro.",
-    "line_1": "To celebrate the new Mintis Launcher release, we are hosting a massive community giveaway! Five lucky players will take home lifetime Mintis+ ranks and exclusive seasonal cosmetics.",
+    "id": "waypoint-system-2026-11",
+    "title": "Find Your Way Back",
+    "tag": "CLIENT NEWS",
+    "summary": "The Waypoint system gets a cleaner look in Client v2.4.",
+    "line_1": "Mark the places you want to remember and make exploring feel a little less daunting.",
     "line_2": "",
-    "line_3": "How to enter: Join our official Discord server, head over to the #giveaways channel, and react to the pinned message before December 5th. Winners will be announced live—good luck!",
+    "line_3": "The redesigned Waypoint system makes your saved locations easier to navigate. Plan your next trip, then set off!",
     "image": "jungle-lake.png",
     "skinImage": "skinmc.png",
-    "background": "#2b1215"
+    "background": "#25334b"
+  },
+  {
+    "id": "animated-cosmetics-2026-11",
+    "title": "Cosmetics in Motion",
+    "tag": "COSMETICS",
+    "summary": "Animated cloaks and wings are supported in Mintis Client v2.4.",
+    "line_1": "Add a little movement to your look with support for animated cloaks and wings.",
+    "line_2": "",
+    "line_3": "Pick a cosmetic you love and show it off in your next session. Your style should be as individual as your builds.",
+    "image": "jungle-lake.png",
+    "skinImage": "skinmc.png",
+    "background": "#392447"
+  },
+  {
+    "id": "winter-builds-2026-11",
+    "title": "Show Us Your Winter Builds",
+    "tag": "COMMUNITY",
+    "summary": "Share a screenshot of what you're building this season.",
+    "line_1": "Snowy cabins, grand ice castles, or a cozy base for your next survival world—we want to see what you're creating.",
+    "line_2": "",
+    "line_3": "Share your favorite build with the Mintis community and get inspired by what other players are making.",
+    "image": "jungle-lake.png",
+    "skinImage": "skinmc.png",
+    "background": "#263746"
+  },
+  {
+    "id": "mintis-client-update-guide-2026-11",
+    "title": "Get the Latest Client",
+    "tag": "UPDATE",
+    "summary": "A quick reminder to restart your launcher after the Client v2.4 release.",
+    "line_1": "The Mintis Client v2.4 update is available, with refreshed HUD modules, Waypoints, and animated cosmetics support.",
+    "line_2": "",
+    "line_3": "Restart your launcher to check for the update, then launch your profile and try out what's new.",
+    "image": "jungle-lake.png",
+    "skinImage": "skinmc.png",
+    "background": "#34412b"
   }
 ]
